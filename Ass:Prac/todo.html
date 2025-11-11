@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            /* Adds spacing between the input and button */
+            margin: 20px;
+        }
+
+        input[type="text"] {
+            padding: 5px;
+            font-size: 16px;
+            flex-grow: 1;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 5px 10px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #33ed33;
+            border-radius: 10px;
+        }
+        table {
+
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .actions button {
+            padding: 5px 10px;
+            font-size: 14px;
+            cursor: pointer;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .danger-btn{
+            background-color: crimson;
+            color: #f5f5f5;
+        }
+
+        .add-btn{
+            background-color: skyblue;
+            color: darkslategray;
+        }
+        .markComplete{
+            text-decoration: line-through;
+        }
+    </style>
+</head>
+
+<body>
+    <form id="form" method="post">
+        <input id="form-input" type="text" placeholder="Enter task" />
+        <button type="submit">Add</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>TO-Do</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="to-do-body">
+        </tbody>
+    </table>
+</body>
+
+<script src="./main.js"></script>
+
+</html>
